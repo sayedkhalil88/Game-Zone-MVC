@@ -55,8 +55,6 @@ Game-Zone-MVC/
 ├── Data/
 └── README.md
 
-text
-
 ---
 
 ## 🚀 Future Enhancements
