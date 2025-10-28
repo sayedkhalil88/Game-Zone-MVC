@@ -1,0 +1,11 @@
+﻿global using Game_Zone.ViewModels;
+global using Microsoft.AspNetCore.Mvc;
+global using System.ComponentModel.DataAnnotations;
+global using Game_Zone.Data;
+global using Game_Zone.Services;
+global using Game_Zone.Models;
+global using System.ComponentModel.DataAnnotations.Schema;
+global using Microsoft.EntityFrameworkCore;
+global using Microsoft.AspNetCore.Mvc.Rendering;
+global using static System.Net.Mime.MediaTypeNames;
+global using  GameZone.Settings;
